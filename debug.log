@@ -1,0 +1,82 @@
+ERROR 2026-07-08 14:00:53,190 services Cache operation failed: Cache down
+ERROR 2026-07-08 14:00:53,194 services User status cache update failed: Cache down
+INFO 2026-07-08 14:00:53,473 services [notification] -> user 6: New message from sender ({'message_id': 1})
+ERROR 2026-07-08 14:00:53,476 tasks Notification failed for message 1: Cache down
+INFO 2026-07-08 14:04:17,768 services [notification] -> user 2: New message from sender ({'message_id': 1})
+INFO 2026-07-08 14:04:17,770 tasks Notification sent for message 1
+INFO 2026-07-08 14:04:23,743 services [notification] -> user 8: New message from sender ({'message_id': 2})
+INFO 2026-07-08 14:04:23,745 tasks Notification sent for message 2
+INFO 2026-07-08 14:04:27,418 services [notification] -> user 12: New message from sender ({'message_id': 4})
+INFO 2026-07-08 14:04:27,421 tasks Notification sent for message 4
+ERROR 2026-07-08 14:04:30,704 services Cache operation failed: Cache down
+ERROR 2026-07-08 14:04:30,705 services User status cache update failed: Cache down
+INFO 2026-07-08 14:04:30,708 services [notification] -> user 14: New message from sender ({'message_id': 5})
+ERROR 2026-07-08 14:04:30,709 tasks Notification failed for message 5: Cache down
+INFO 2026-07-08 14:04:38,354 services [notification] -> user 18: New message from sender ({'message_id': 11})
+INFO 2026-07-08 14:04:38,356 tasks Notification sent for message 11
+INFO 2026-07-08 14:04:38,361 services [notification] -> user 18: New message from sender ({'message_id': 12})
+INFO 2026-07-08 14:04:38,365 tasks Notification sent for message 12
+INFO 2026-07-08 14:04:38,370 services [notification] -> user 18: New message from sender ({'message_id': 13})
+INFO 2026-07-08 14:04:38,373 tasks Notification sent for message 13
+ERROR 2026-07-08 14:04:41,801 services Cache operation failed: Cache down
+INFO 2026-07-08 14:04:41,804 services [notification] -> user 20: New message from sender ({'message_id': 14})
+INFO 2026-07-08 14:04:41,805 tasks Notification sent for message 14
+INFO 2026-07-08 14:04:47,185 services [notification] -> user 2: New message from sender ({'message_id': 1})
+INFO 2026-07-08 14:04:47,187 tasks Notification sent for message 1
+INFO 2026-07-08 14:04:51,761 services [notification] -> user 8: New message from sender ({'message_id': 2})
+INFO 2026-07-08 14:04:51,762 tasks Notification sent for message 2
+INFO 2026-07-08 14:04:55,036 services [notification] -> user 12: New message from sender ({'message_id': 4})
+INFO 2026-07-08 14:04:55,037 tasks Notification sent for message 4
+ERROR 2026-07-08 14:04:56,764 services Cache operation failed: Cache down
+ERROR 2026-07-08 14:04:56,765 services User status cache update failed: Cache down
+INFO 2026-07-08 14:04:56,767 services [notification] -> user 14: New message from sender ({'message_id': 5})
+ERROR 2026-07-08 14:04:56,769 tasks Notification failed for message 5: Cache down
+INFO 2026-07-08 14:05:00,613 services [notification] -> user 18: New message from sender ({'message_id': 11})
+INFO 2026-07-08 14:05:00,615 tasks Notification sent for message 11
+INFO 2026-07-08 14:05:00,618 services [notification] -> user 18: New message from sender ({'message_id': 12})
+INFO 2026-07-08 14:05:00,619 tasks Notification sent for message 12
+INFO 2026-07-08 14:05:00,624 services [notification] -> user 18: New message from sender ({'message_id': 13})
+INFO 2026-07-08 14:05:00,626 tasks Notification sent for message 13
+ERROR 2026-07-08 14:05:02,294 services Cache operation failed: Cache down
+INFO 2026-07-08 14:05:02,297 services [notification] -> user 20: New message from sender ({'message_id': 14})
+INFO 2026-07-08 14:05:02,298 tasks Notification sent for message 14
+INFO 2026-07-08 14:05:58,483 services [notification] -> user 2: New message from sender ({'message_id': 1})
+INFO 2026-07-08 14:05:58,486 tasks Notification sent for message 1
+INFO 2026-07-08 14:06:09,869 services [notification] -> user 8: New message from sender ({'message_id': 2})
+INFO 2026-07-08 14:06:09,871 tasks Notification sent for message 2
+INFO 2026-07-08 14:06:13,491 services [notification] -> user 12: New message from sender ({'message_id': 4})
+INFO 2026-07-08 14:06:13,492 tasks Notification sent for message 4
+ERROR 2026-07-08 14:06:16,326 services Cache operation failed: Cache down
+ERROR 2026-07-08 14:06:16,327 services User status cache update failed: Cache down
+INFO 2026-07-08 14:06:16,329 services [notification] -> user 14: New message from sender ({'message_id': 5})
+ERROR 2026-07-08 14:06:16,330 tasks Notification failed for message 5: Cache down
+INFO 2026-07-08 14:06:21,434 services [notification] -> user 18: New message from sender ({'message_id': 11})
+INFO 2026-07-08 14:06:21,436 tasks Notification sent for message 11
+INFO 2026-07-08 14:06:21,439 services [notification] -> user 18: New message from sender ({'message_id': 12})
+INFO 2026-07-08 14:06:21,441 tasks Notification sent for message 12
+INFO 2026-07-08 14:06:21,446 services [notification] -> user 18: New message from sender ({'message_id': 13})
+INFO 2026-07-08 14:06:21,448 tasks Notification sent for message 13
+ERROR 2026-07-08 14:06:23,472 services Cache operation failed: Cache down
+INFO 2026-07-08 14:06:23,474 services [notification] -> user 20: New message from sender ({'message_id': 14})
+INFO 2026-07-08 14:06:23,475 tasks Notification sent for message 14
+INFO 2026-07-08 14:09:15,255 services [notification] -> user 2: New message from sender ({'message_id': 1})
+INFO 2026-07-08 14:09:15,257 tasks Notification sent for message 1
+INFO 2026-07-08 14:09:20,017 services [notification] -> user 8: New message from sender ({'message_id': 2})
+INFO 2026-07-08 14:09:20,018 tasks Notification sent for message 2
+ERROR 2026-07-08 14:09:21,591 services Failed to dispatch notification task: Notification failed
+INFO 2026-07-08 14:09:23,344 services [notification] -> user 12: New message from sender ({'message_id': 4})
+INFO 2026-07-08 14:09:23,345 tasks Notification sent for message 4
+ERROR 2026-07-08 14:09:24,832 services Cache operation failed: Cache down
+ERROR 2026-07-08 14:09:24,833 services User status cache update failed: Cache down
+INFO 2026-07-08 14:09:24,835 services [notification] -> user 14: New message from sender ({'message_id': 5})
+WARNING 2026-07-08 14:09:24,836 tasks Cache update failed for message 5: Cache down
+INFO 2026-07-08 14:09:24,836 tasks Notification sent for message 5
+INFO 2026-07-08 14:09:27,771 services [notification] -> user 18: New message from sender ({'message_id': 11})
+INFO 2026-07-08 14:09:27,772 tasks Notification sent for message 11
+INFO 2026-07-08 14:09:27,778 services [notification] -> user 18: New message from sender ({'message_id': 12})
+INFO 2026-07-08 14:09:27,780 tasks Notification sent for message 12
+INFO 2026-07-08 14:09:27,783 services [notification] -> user 18: New message from sender ({'message_id': 13})
+INFO 2026-07-08 14:09:27,785 tasks Notification sent for message 13
+ERROR 2026-07-08 14:09:29,279 services Cache operation failed: Cache down
+INFO 2026-07-08 14:09:29,282 services [notification] -> user 20: New message from sender ({'message_id': 14})
+INFO 2026-07-08 14:09:29,283 tasks Notification sent for message 14

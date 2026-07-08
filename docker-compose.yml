@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: darkbytes
+      POSTGRES_USER: darkbytes_user
+      POSTGRES_PASSWORD: darkbytes_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  web:
+    build: .
+    command: sh -c "python manage.py migrate && python manage.py runserver 0.0.0.0:8000"
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+      - redis
+    environment:
+      - DATABASE_URL=postgresql://darkbytes_user:darkbytes_pass@db:5432/darkbytes
+      - REDIS_URL=redis://redis:6379/0
+
+  celery_worker:
+    build: .
+    command: celery -A darkbytes worker --loglevel=info
+    volumes:
+      - .:/app
+    depends_on:
+      - db
+      - redis
+    environment:
+      - DATABASE_URL=postgresql://darkbytes_user:darkbytes_pass@db:5432/darkbytes
+      - REDIS_URL=redis://redis:6379/0
+
+  celery_beat:
+    build: .
+    command: celery -A darkbytes beat --loglevel=info
+    volumes:
+      - .:/app
+    depends_on:
+      - db
+      - redis
+    environment:
+      - DATABASE_URL=postgresql://darkbytes_user:darkbytes_pass@db:5432/darkbytes
+      - REDIS_URL=redis://redis:6379/0
+
+volumes:
+  postgres_data:
